@@ -1,0 +1,6 @@
+# تجاهل الملفات الحساسة
+*.env
+*.key
+*.token
+*.pem
+node_modules/
